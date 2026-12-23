@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.7.0",
-    "generatedAt": "2026-12-17T11:39:29.864782528Z",
+    "version": "1.8.0",
+    "generatedAt": "2026-12-23T02:32:22.473727429Z",
     "templateType": "trip_pet",
     "propertyId": "51796f13-3a35-4ede-acc2-d3faf8d29d74",
     "homepageId": "01a25462-bfa2-7d6c-87d9-dae9b44a9e8b"
@@ -2584,8 +2584,8 @@
             "title": "",
             "images": [
               {
-                "id": "01a25462-f9c1-7b50-bc15-6ca8b75043e2",
-                "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25462-bfa2-7d6c-87d9-dae9b44a9e8b/popup/1796712090955-ppm7a986hh.jpg",
+                "id": "01a2a0be-1083-7830-96f5-c13cc891f5b4",
+                "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a25462-bfa2-7d6c-87d9-dae9b44a9e8b/popup/1797993140047-v31mm0h22w.png",
                 "sortOrder": 1,
                 "description": "",
                 "isSelected": true,
